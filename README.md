@@ -42,7 +42,7 @@ Real, publicly published Victorian Government open data
   but flagged as a limitation
 
 ## Status
-Work in progress — planned next: Work in progress. Planned next steps:
+Work in progress —> planned next: Work in progress. Planned next steps:
 - Add regional train station patronage data for a metro vs. regional comparison
 - Extend YoY analysis with more financial years as new data is published
 - Build a simple Power BI dashboard on top of the key queries
